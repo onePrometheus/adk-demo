@@ -16,6 +16,7 @@ npm run uc:02 -- "Ton prompt personnalisé"
 npm run uc:03 -- "Ton prompt personnalisé"
 npm run uc:04 -- "Ton prompt personnalisé"
 npm run uc:05 -- "Ton prompt personnalisé"
+npm run uc:06 -- "Ton prompt personnalisé"
 ```
 
 ## Cas d'usage
@@ -27,3 +28,4 @@ npm run uc:05 -- "Ton prompt personnalisé"
 | **03** | `npm run uc:03` | Human-in-the-loop (`ToolConfirmation` : `approve` / `edit` / `reject`) |
 | **04** | `npm run uc:04` | Équipe multi-agents (`AgentTool` + `App` + `GlobalInstructionPlugin`) |
 | **05** | `npm run uc:05` | Plugins transversaux (`SecurityPlugin` + `ReflectAndRetryToolPlugin`) |
+| **06** | `npm run uc:06` | Workflow en graphe (`Workflow`, `FunctionNode`, boucle, fan-out parallèle & `JoinNode`) |
