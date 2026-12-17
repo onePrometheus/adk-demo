@@ -10,7 +10,8 @@
     "uc:01": "tsx src/use-cases/01-basic-inference/index.ts",
     "uc:02": "tsx src/use-cases/02-tool-calling/index.ts",
     "uc:03": "tsx src/use-cases/03-human-in-the-loop/index.ts",
-    "uc:04": "tsx src/use-cases/04-multi-agent-team/index.ts"
+    "uc:04": "tsx src/use-cases/04-multi-agent-team/index.ts",
+    "uc:05": "tsx src/use-cases/05-plugins/index.ts"
   },
   "dependencies": {
     "@agentclientprotocol/sdk": "^2.15.0",
