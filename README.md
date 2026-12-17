@@ -5,14 +5,14 @@ Démonstrateur minimaliste **Google ADK** (`@google/adk`, TypeScript) — un con
 ## Prérequis
 
 - Node.js 22+
-- En local (par défaut) : [Ollama](https://ollama.com) avec `ministral-3:3b` (`ollama pull ministral-3:3b`)
-- Ou Gemini API : exporter `GOOGLE_API_KEY` (voir `.env.example`)
+- Une clé API Gemini (`GOOGLE_API_KEY`) dans `.env` (voir `.env.example`)
 
 ## Commandes
 
 ```bash
 npm run typecheck
 npm run uc:01 -- "Ton prompt personnalisé"
+npm run uc:02 -- "Ton prompt personnalisé"
 ```
 
 ## Cas d'usage
@@ -20,3 +20,4 @@ npm run uc:01 -- "Ton prompt personnalisé"
 | UC | Script | Concept |
 |---|---|---|
 | **01** | `npm run uc:01` | Inférence simple (`LlmAgent` + `InMemoryRunner`) |
+| **02** | `npm run uc:02` | Appel d'outils (`LlmAgent` + `FunctionTool` Zod) |
