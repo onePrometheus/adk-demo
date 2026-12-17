@@ -14,6 +14,7 @@ npm run typecheck
 npm run uc:01 -- "Ton prompt personnalisé"
 npm run uc:02 -- "Ton prompt personnalisé"
 npm run uc:03 -- "Ton prompt personnalisé"
+npm run uc:04 -- "Ton prompt personnalisé"
 ```
 
 ## Cas d'usage
@@ -23,3 +24,4 @@ npm run uc:03 -- "Ton prompt personnalisé"
 | **01** | `npm run uc:01` | Inférence simple (`LlmAgent` + `InMemoryRunner`) |
 | **02** | `npm run uc:02` | Appel d'outils (`LlmAgent` + `FunctionTool` Zod) |
 | **03** | `npm run uc:03` | Human-in-the-loop (`ToolConfirmation` : `approve` / `edit` / `reject`) |
+| **04** | `npm run uc:04` | Équipe multi-agents (`AgentTool` + `App` + `GlobalInstructionPlugin`) |
